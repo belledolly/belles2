@@ -1,0 +1,125 @@
+/* Estilos básicos */
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: #f7e6ff;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #ff69b4;
+    color: white;
+    padding: 2rem 1rem;
+    text-align: center;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+header h1 {
+    margin: 0;
+    font-size: 3rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+header p {
+    margin: 0.5rem 0 0;
+    font-size: 1.2rem;
+}
+
+main {
+    padding: 2rem;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.bio-section {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2rem;
+    background-color: #fff;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+@media (min-width: 768px) {
+    .bio-section {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+}
+
+.bio-text {
+    flex: 1;
+}
+
+.bio-text h2 {
+    color: #ff1493;
+    border-bottom: 2px solid #ff1493;
+    padding-bottom: 0.5rem;
+    margin-top: 0;
+}
+
+.image-container {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    max-width: 400px;
+    margin-top: 1rem;
+}
+
+.artist-image {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 5px solid #ff69b4;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    background-color: #ffb6c1;
+    color: #8b0000;
+    margin-top: 2rem;
+}
+
+/* Ferramentas de Acessibilidade */
+
+/* Link "Pular para o conteúdo" */
+.skip-link {
+    position: absolute;
+    top: -40px;
+    left: 0;
+    background: #ff1493;
+    color: white;
+    padding: 8px;
+    z-index: 100;
+    text-decoration: none;
+    transition: top 0.3s;
+}
+
+.skip-link:focus {
+    top: 0;
+}
+
+/* Foco em elementos interativos */
+:focus {
+    outline: 2px solid #007bff;
+    outline-offset: 2px;
+}
+
+/* Contraste de cores (já bom, mas é bom ter em mente) */
+/* O contraste entre o texto e o fundo é crucial para acessibilidade */
+/* O body tem um bom contraste entre #333 (texto) e #f7e6ff (fundo) */
+/* Acessibilidade de fonte */
+body {
+    /* Garante que a fonte seja redimensionável e legível */
+    font-size: 16px;
+}
+
+/* Melhorias para leitores de tela */
+/* Atributos `aria-` podem ser usados, mas por enquanto, os elementos semânticos já ajudam bastante */
